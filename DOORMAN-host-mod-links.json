@@ -13,15 +13,6 @@
     ] },
     { "id": "com.user.f4phantom", "github": "https://github.com/mon22144/f4-phantom-mod-for-nuclear-option/releases/download/v1.3.7/F4PhantomMod.zip", "sha256": "05fb5a09579fa5b060e0a148a499f8d8d05d7962588f8896f2e1fc3cee9772f1", "required": true, "files": [
       { "path": "F4PhantomMod/F4PhantomMod.dll", "sha256": "05fb5a09579fa5b060e0a148a499f8d8d05d7962588f8896f2e1fc3cee9772f1", "size": 190142464 }
-    ] },
-    { "id": "local.f15ex.mtd", "github": "https://github.com/Cola-Kerman/F-15EX-SMTD/releases/download/1.0.25/F15EX.MTD_v1.0.25.7z", "password": "0bdsVXPq0JE0EVEy", "sha256": "474ccebb44539676bef1dcde5090862e363d1aee1419adeddf3a0cadb89e10e0", "required": true, "files": [
-      { "path": "F15EX/F15EX.MTD.dll", "sha256": "474ccebb44539676bef1dcde5090862e363d1aee1419adeddf3a0cadb89e10e0", "size": 98564096 }
-    ] },
-    { "id": "local.f35c.lightning2", "github": "https://github.com/Cola-Kerman/F-35C/releases/download/1.0.22/F35C.LightningII_v1.0.22.7z", "password": "AZKm!2BbtFh$vr4", "sha256": "05864fc47ed512b94093970835ddd15316853bdfff30beb1e67ed7c1d00509de", "required": true, "files": [
-      { "path": "F35C/F35C.LightningII.dll", "sha256": "05864fc47ed512b94093970835ddd15316853bdfff30beb1e67ed7c1d00509de", "size": 76588032 }
-    ] },
-    { "id": "local.su33.flankerd", "github": "https://github.com/Cola-Kerman/SU-33M/releases/download/1.0.10/Su33M_AC8_FlankerD_Standalone_v1.0.10.zip", "password": "MoNvheS6Lvf9E9R3", "sha256": "1a49d412daca955d0e0fd082f810c84964db99685f5c53456d1f6e78da96c1f6", "required": true, "files": [
-      { "path": "Su33/Su33.FlankerD.dll", "sha256": "1a49d412daca955d0e0fd082f810c84964db99685f5c53456d1f6e78da96c1f6", "size": 57574912 }
     ] }
   ],
   "maps": ["IronjawSound", "cm.kellys-wake-island.c099c30e", "cm.swissalps.3363c1ec"],
