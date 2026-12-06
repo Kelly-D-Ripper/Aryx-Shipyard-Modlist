@@ -3,7 +3,6 @@
   "schema": 1,
   "publishedCopy": "https://github.com/Kelly-D-Ripper/Aryx-Shipyard-Modlist",
   "mods": [
-    { "id": "PlayableVehicles", "github": "https://github.com/Rap3/NuclearOption-PlayableVehicles/releases/download/v1.2.5/PlayableVehicles.dll", "sha256": "f877e0a4bcff312a18ce3e564963deb8813fa2b08e89dd748c3f020e14136b5b" },
     { "id": "aryx_interceptor1", "github": "https://github.com/Aryx3D/Aryx-s-FS-41-Eclipse" },
     { "id": "baanish.icarus", "github": "https://github.com/baanish/F-204-Icarus-II/releases/download/v0.4.4/Icarus-v0.4.4-plugin-only.zip", "sha256": "c366d6ea5ad706b87132e7ae5e17e35889887f0a5332cff1b80107c2d0e135e0" },
     { "id": "com.minec.NOPlayerSlingload", "github": "https://github.com/MinecrackTyler/NOPlayerSlingload/releases/download/v1.0.0/NOPlayerSlingload_1.0.0.dll", "sha256": "8b0e872ccc584840c971255cd849c08d347a86d762d88058592c38243767bfd2" },
